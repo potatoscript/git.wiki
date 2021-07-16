@@ -2,4 +2,4 @@
 | Title    | Remark/code  |
 | -------------| -----|
 | [Installation](https://github.com/potatoscript/git/wiki/Installation) | Setup|
-| [Basic Command](https://github.com/potatoscript/git/wiki/Basic) | Basic Operation |
+| [Move your project to Remote](https://github.com/potatoscript/git/wiki/Move-Project-to-Remote) |  |
