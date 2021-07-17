@@ -1,17 +1,18 @@
-- use `$ ls` to list out the project folder that you want to track on
+- use `$ ls` to list out the project folder that you want to track on<br>
 - next `cd` to the folder 
 
-- create a directory for our project
+- create a directory for our project<br>
   `mkdir myproject` and then cd to the directory `cd myproject`
 
 - after you decided the location of the project use `init` to create a git folder in your project <br>
   `$ git init`   to initializing empty Git repository in our project directory<br>
    NOTE: the .git file that create by init was hidden file and you should not do anything on it. <br>
          It will store all the history of our project .
-- to list all the file in the folder
-  `$ ls`     for short list without hidden file
-  `$ ls -a`  for short list with hidden file
-  `$ ls -la` for full detail list with hidden file
+
+- to list all the file in the folder<br>
+  `$ ls`     for short list without hidden file<br>
+  `$ ls -a`  for short list with hidden file<br>
+  `$ ls -la` for full detail list with hidden file<br>
 
 - to make your git command look beautiful you can download `posh-git` for window
 
@@ -29,7 +30,7 @@
            b. Staging Area - Commit <br> 
            c. .git directory (Repository) - Checkout the project
 
-- To View the status 
+- To View the status <br>
     a. `$ git status`    //for full status<br>
     b. `$ git status -s` //for short status
 
@@ -37,7 +38,7 @@
            a. `$ git add <file>` to add individual file one by one<br>       
            b. `$ git add -A` to add all the file at one time<br>
            c. `$ git add file.js file2.js` to staging multiple files<br>
-           d. `$ git add .` to staging the current directory and all its content
+           d. `$ git add .` to staging the current directory and all its content<br>
            e. `$ git add *.js` to staging with a pattern
 
 - To remove the file from the Staging Area use `reset`<br>
