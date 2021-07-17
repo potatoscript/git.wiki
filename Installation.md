@@ -3,14 +3,20 @@
 2. First Time Setup:
    - check version : <br>
      `$ git --version`
-   - register your user-name and user-email<br>
+   - register your user-name and user-email and default editor<br>
      `$ git config --global user.name "Bruce"`<br>
-     `$ git config --global user.email "Bruce@yahoo.com"`<br>
+     `$ git config --global user.email "potatoscript@yahoo.com"`<br>
+     `$ git config --global core.editor "code --wait"`  // the --wait is to let the terminal to wait for us to close the editor<br>
+     `$ git config --global -e`  //this will open up the editor for your config setting<br>
    - to check the value of the config : <br>
-     `$ git config --list`
+     `$ git config --list`<br>
+   - to config the end of line<br>
+     `git config --global core.autocrlf true`  //window setting<br>
+     `git config --global core.autocrilf input` // for LINUX or MAC
    - to clear the terminal just press `Ctrl + L`
 
 2. Need Help
+   - `$ git config -h` //for the short version of help<br>
    - git help `<verb>`<br>
      `$ git help config`
    - git `<verb>` --help
