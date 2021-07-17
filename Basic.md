@@ -28,13 +28,7 @@
            b. you can use `$ git log` to see the commit summary information<br>
          - you can use `$ git diff` to see the change on the code you had done
 
-     (2) Cloning a REMOTE REPO - after commit you need to push to the remote area for sharing to other<br>
-         - `$ git clone <url> <where to clone>`<br>
-         - example : `$ git clone ../my_repo.git .` from my localhost or<br>
-                     `$ git clone https://github.com/potatoscript/my_repo.git .` from web<br>
-           Note the `.` at the end mean clone all the files and folder<br>
-         - Pushing changes <br>
-           we pull `$ git pull origin master` to get the latest changed repo then `$ git push origin master`
+
 
 
 
