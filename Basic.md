@@ -19,9 +19,17 @@
 - to remove the folder for tracking on the project use <br> 
            `$ rm -rf .git`
 
-- before commit we need to decide which file to be send to the repositories and which wont<br>
-           let create a gitignore file via<br>
-           `$ touch .gitignore `<br>
+- Ignoring Directory or File<br>
+  Before commit we need to decide which file to be send to the repositories and which wont<br>
+  a. Create a gitignore file via `$ touch .gitignore ` or <br>  
+     `$ echo logs/ > .gitignore` this will create a .gitignore file with logs/ content<br>
+      - use `code .gitignore` to open the .gitignore in our editor and add the directory and file to be ignored example: logs/ *.log<br>
+  b. If you add and commit the directory before adding it to the .gitignore its wouldn't ignore it<br>
+     - to solve this problem we need to remove this directory from the staging area<br>
+     - let list out all the files in the staging area using `$ git ls-files`<br>
+       `$ git rm --cached -r <files> or <directory>` this will only remove the directory or file from the staging are only not working dir<br>
+     - let check at `https://github.com/github/gitignore` to check the gitignore file for difference programming language.
+
 - Add the file or folder that do not wish to be send to the repositories in the .gitignore file<br>
            `*.pyc` this will ignore all the .pyc extension file<br>
 
