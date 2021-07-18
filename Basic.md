@@ -25,6 +25,12 @@
 - Add the file or folder that do not wish to be send to the repositories in the .gitignore file<br>
            `*.pyc` this will ignore all the .pyc extension file<br>
 
+- Add file to the directory or project <br>
+  `$ echo "some content here" > file1.txt
+
+- To add more content to the file we use `>>` in the echo <br>
+  `$ echo "new line of content" >>` file1.txt
+
 - There are three area<br>
            a. Working Directory - Stage Fixes<br>
            b. Staging Area - Commit <br> 
@@ -42,16 +48,36 @@
            e. `$ git add *.js` to staging with a pattern
 
 - To remove the file from the Staging Area use `reset`<br>
-           a. use `$ git reset <file>` to reset the particular file<br>
-           b. use `$ git reset` to reset all files from the Staging Area<br> 
+   a. use `$ git reset <file>` to reset the particular file<br>
+   b. use `$ git reset` to reset all files from the Staging Area<br>
+   c. or use `$ rm <file>`  only remove from the origin not at staging area<br>       
+   d. use `$ git rm <file>` can remove the file from the origin and staging area<br> 
 
-- Next Commit to .git directory<br>
-           a. `$ git commit -m "some message here"`<br>
-           b. you can use `$ git log` to see the commit summary information<br>
+- Next Commit to .git directory = Now we have a snapshot in the staging area ready to be permanently stored in our repository<br>
+   a. `$ git commit -m "some message here"`<br>
+   b. you can use `$ git log` to see the commit summary information<br>
+   c. If short one-linear description is not sufficient<br> 
+      you want to explain some details to give context for example if you worked on a bug<br>
+      In situations like this we drop the message and just type `$ git commit` and press enter this opens our default editor.<br>
+      A short description should be less than 80 characters then we add a line break<br>
+      And follow by Long description<br>
 
 - you can use `$ git diff` to see the change on the code you had done
 
+- you can skip the staging step as well only if you know what you are doing if you are 100% sure that your code<br>
+  your change don't need to be reviewed because that's the whole point of having a staging area<br>
+  `$ git commit -a -m "message here"` you are skipping `$ git add -a` or<br>
+  `$ git commit -am "message here"`
+ 
+- move and rename the file<br>
+  `$ mv file1.txt main.js` the file1.js was renamed to main.js<br>
+  next we need to staging the change <br>
+  `$ git add file1.txt` and `$ git add main.js`<br>
+  - if we use `$ git mv file1.txt main.js` we don't need to run `$ git add file1.txt` and `$ git add main.js` again<br>
 
+
+
+ 
 
 
 
