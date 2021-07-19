@@ -10,3 +10,4 @@
 | [Viewing the History](https://github.com/potatoscript/git/wiki/View-History)||
 | [Viewing a Commit](https://github.com/potatoscript/git/wiki/View-Commit)||
 | [Workflow](https://github.com/potatoscript/git/wiki/Workflow)|Clone Pull Push from Remote|
+| [Workflow with feature branch](https://github.com/potatoscript/git/wiki/Workflow-feature)|Master-Develop-Feature|
