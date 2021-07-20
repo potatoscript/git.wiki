@@ -2,6 +2,7 @@
 | Title    | Remark/code  |
 | -------------| -----|
 | [Installation](https://github.com/potatoscript/git/wiki/Installation) | Setup and Configuration GIT|
+| [Alias Setup](https://github.com/potatoscript/git/wiki/Alias-Setup)|shortcut for those long long commands|
 | [Basic Operation](https://github.com/potatoscript/git/wiki/Basic)|status commit ignore |
 | [Move your project to Remote](https://github.com/potatoscript/git/wiki/Move-Project-to-Remote) |  |
 | [Restoring a File to an Earlier Version](https://github.com/potatoscript/git/wiki/Restore-File-Version)| |
