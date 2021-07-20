@@ -23,7 +23,25 @@ C. Create Tag :
 5. `$ git log --oneline --decorate --graph --all `
 
 D. Create Feature branch: if you got couple of peoples working together at the develop branch at once
-1. 
+
+E. To merge the feature branch into the develop we type <br>
+1. checkout to the develop branch `$ git checkout develop `
+2. merge the feature branch into it `$ git merge feat1` develop will be updated by the feature branch
+3. next is to delete the feat1 branch `$ git branch -d feat1`
+4. next checkout to the master or main branch `$ git checkout main`
+5. "$ git merge develop" this will bring the develop into the master branch<br>
+    and you will see the `Fast-forward` keyword it mean you move the master branch all the way to the latest commit
+6. then tag the master branch `$ git tag -a v1.1 -m "Added second release tag"`
+7. 
+
+
+
+
+
+
+
+
+
 
 
 
