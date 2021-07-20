@@ -35,8 +35,9 @@
 - Add the file or folder that do not wish to be send to the repositories in the .gitignore file<br>
            `*.pyc` this will ignore all the .pyc extension file<br>
 
-- Add file to the directory or project <br>
-  `$ echo "some content here" > file1.txt
+- Add file to the directory or project 
+  1. `$ echo "some content here" > file1.txt` or
+  2. `$ touch file1.txt` without adding any content to it
 
 - To add more content to the file we use `>>` in the echo <br>
   `$ echo "new line of content" >>` file1.txt
