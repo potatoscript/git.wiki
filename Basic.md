@@ -14,6 +14,8 @@
   `$ ls -a`  for short list with hidden file<br>
   `$ ls -la` for full detail list with hidden file<br>
 
+- to see the content of a file `$ cat file.txt`
+
 - to make your git command look beautiful you can download `posh-git` for window
 
 - to remove the folder for tracking on the project use <br> 
