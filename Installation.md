@@ -13,6 +13,12 @@
    - to config the end of line<br>
      `git config --global core.autocrlf true`  //window setting<br>
      `git config --global core.autocrilf input` // for LINUX or MAC
+
+   - To use code editor to view the change diff:<br>
+     (1) `$ git config --global diff.tool vscode` this just give a name for our diff tool that is vscode<br>
+     (2) `$ git config --global difftool.vscode.cmd "code --wait --diff $LOCAL $REMOTE"` <br>
+       this is to set how we going to launch the diff.tool. ($LOCAL and $REMOTE is the placeholders for the old and new copies of the file)<br>
+
    - to clear the terminal just press `Ctrl + L`
 
 2. Need Help
