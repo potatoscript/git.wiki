@@ -22,6 +22,8 @@ C. Create Tag :
 4. `$ git push --tags origin main or master` to push the tag to the remote master or main depend on your setting
 5. `$ git log --oneline --decorate --graph --all `
 
+D. Create Feature branch: if you got couple of peoples working together at the develop branch at once
+1. 
 
 
 
