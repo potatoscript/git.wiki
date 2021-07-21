@@ -1,16 +1,16 @@
 # GIT Cheat Sheets:
 | Title    | Remark/code  |
 | -------------| -----|
-| [Installation](https://github.com/potatoscript/git/wiki/Installation) | Setup and Configuration GIT|
+| [Installation](https://github.com/potatoscript/git/wiki/Installation) | Setup and Configuration GIT `config`|
 | [Alias Setup](https://github.com/potatoscript/git/wiki/Alias-Setup)|shortcut for those long long commands|
-| [Basic Operation](https://github.com/potatoscript/git/wiki/Basic)|status commit ignore |
-| [Editing File](https://github.com/potatoscript/git/wiki/Editing-File)|with `vim` or `code`|
-| [Move your project to Remote](https://github.com/potatoscript/git/wiki/Move-Project-to-Remote) |  |
-| [Restoring a File to an Earlier Version](https://github.com/potatoscript/git/wiki/Restore-File-Version)| |
-| [TroubleShooting](https://github.com/potatoscript/git/wiki/TroubleShooting)|`git reset` `git checkout` and `git revert` |
-| [Unstaging Files](https://github.com/potatoscript/git/wiki/Unstaging-Files)| |
-| [Viewing Staged & Unstaged Changes](https://github.com/potatoscript/git/wiki/View-Unstaged)| |
-| [Viewing the History](https://github.com/potatoscript/git/wiki/View-History)||
-| [Viewing a Commit](https://github.com/potatoscript/git/wiki/View-Commit)||
-| [Workflow](https://github.com/potatoscript/git/wiki/Workflow)|Clone Pull Push from Remote|
-| [Workflow with feature branch](https://github.com/potatoscript/git/wiki/Workflow-feature)|Master-Develop-Feature|
+| [Basic Operation](https://github.com/potatoscript/git/wiki/Basic)|`init` `status` `commit` `cat` list `ls` `echo` `touch` `rm` |
+| [Editing File](https://github.com/potatoscript/git/wiki/Editing-File)| read file `cat` and edit file `vim` or `code`|
+| [Move your project to Remote](https://github.com/potatoscript/git/wiki/Move-Project-to-Remote) | `remote` `push` |
+| [Restoring a File to an Earlier Version](https://github.com/potatoscript/git/wiki/Restore-File-Version)|`restore` |
+| [TroubleShooting](https://github.com/potatoscript/git/wiki/TroubleShooting)|`stash`|
+| [Unstaging Files](https://github.com/potatoscript/git/wiki/Unstaging-Files)|`restore` `clean` |
+| [Viewing Staged & Unstaged Changes](https://github.com/potatoscript/git/wiki/View-Unstaged)|`diff --staged` `difftool` |
+| [Viewing the History](https://github.com/potatoscript/git/wiki/View-History)|`log` |
+| [Viewing a Commit](https://github.com/potatoscript/git/wiki/View-Commit)|`show` `ls-tree`|
+| [Workflow basic](https://github.com/potatoscript/git/wiki/Workflow)|Clone Pull Push from Remote and create branch|
+| [Workflow with feature branch](https://github.com/potatoscript/git/wiki/Workflow-feature)|using `tag`|
