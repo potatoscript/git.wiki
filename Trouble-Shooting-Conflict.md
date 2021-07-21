@@ -12,6 +12,7 @@ A. Merge conflicts
     `$ git push origin master` finally push to the remote <br>
 
 2. Local and Local repo conflicts<br>
+   
 
 
 
