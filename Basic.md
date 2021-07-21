@@ -30,7 +30,9 @@
      - to solve this problem we need to remove this directory from the staging area<br>
      - let list out all the files in the staging area using `$ git ls-files`<br>
        `$ git rm --cached -r <files> or <directory>` this will only remove the directory or file from the staging are only not working dir<br>
-     - let check at `https://github.com/github/gitignore` to check the gitignore file for difference programming language.
+     - let check at `https://github.com/github/gitignore` to check the gitignore file for difference programming language.<br>
+  c. you can get the template of the .gitignore at `https://www.codegrepper.com/code-examples/csharp/asp.net+core+.gitignore`
+
 
 - Add the file or folder that do not wish to be send to the repositories in the .gitignore file<br>
            `*.pyc` this will ignore all the .pyc extension file<br>
