@@ -7,7 +7,7 @@
 | [Editing File](https://github.com/potatoscript/git/wiki/Editing-File)| read file `cat` and edit file `vim` or `code`|
 | [Move your project to Remote](https://github.com/potatoscript/git/wiki/Move-Project-to-Remote) | `remote` `push` |
 | [Restoring a File to an Earlier Version](https://github.com/potatoscript/git/wiki/Restore-File-Version)|`restore` |
-| [TroubleShooting](https://github.com/potatoscript/git/wiki/TroubleShooting)|`stash`|
+| [Trouble Shooting Conflict](https://github.com/potatoscript/git/wiki/TroubleShooting)|`stash`|
 | [Unstaging Files](https://github.com/potatoscript/git/wiki/Unstaging-Files)|`restore` `clean` |
 | [Viewing Staged & Unstaged Changes](https://github.com/potatoscript/git/wiki/View-Unstaged)|`diff --staged` `difftool` |
 | [Viewing the History](https://github.com/potatoscript/git/wiki/View-History)|`log` |
