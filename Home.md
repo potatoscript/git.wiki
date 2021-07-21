@@ -6,6 +6,7 @@
 | [Basic Operation](https://github.com/potatoscript/git/wiki/Basic)|status commit ignore |
 | [Move your project to Remote](https://github.com/potatoscript/git/wiki/Move-Project-to-Remote) |  |
 | [Restoring a File to an Earlier Version](https://github.com/potatoscript/git/wiki/Restore-File-Version)| |
+| [TroubleShooting](https://github.com/potatoscript/git/wiki/TroubleShooting)|`git reset` `git checkout` and `git revert` |
 | [Unstaging Files](https://github.com/potatoscript/git/wiki/Unstaging-Files)| |
 | [Viewing Staged & Unstaged Changes](https://github.com/potatoscript/git/wiki/View-Unstaged)| |
 | [Viewing the History](https://github.com/potatoscript/git/wiki/View-History)||
