@@ -12,6 +12,9 @@ A. Merge conflicts
     `$ git push origin master` finally push to the remote <br>
 
 2. Local and Local repo conflicts<br>
+   - create conflict edit file1.txt in new branch and add commit to the branch and checkout to master branch<br>
+   - modify the file1.txt in the master branch and merge  `$ git merge newbranch`<br>
+   -  
    
 
 
