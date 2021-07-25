@@ -21,7 +21,15 @@
 
    - to clear the terminal just press `Ctrl + L`
 
-2. Need Help
+2. Connecting to GitHub with Secure Shell Protocol (SSH), which provides a secure channel over an unsecured network.<br>
+   - Generating a new SSH key<br>
+     `$ ssh-keygen -t RSA -C "potatoscript@yahoo.com"`<br>
+   - Copy the SSH public key to your clipboard.<br>
+     `$ clip < ~/.ssh/id_rsa.pub` <br>
+   - Adding a new SSH key to your GitHub account: <br>
+     `github profile -> setting -> SSH and GPG keys -> Paste your key into the "Key" field -> Click Add SSH key.`
+
+3. Need Help
    - `$ git config -h` //for the short version of help<br>
    - git help `<verb>`<br>
      `$ git help config`
