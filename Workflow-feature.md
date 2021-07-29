@@ -21,6 +21,9 @@ C. Create Tag :
 3. `$ git tag` to see our tag marker that is v1.0
 4. `$ git push --tags origin main or master` to push the tag to the remote master or main depend on your setting
 5. `$ git log --oneline --decorate --graph --all `
+6. How to tag an older commit in Git?<br>
+   `git tag -a v1.2 9fceb02 -m "Message here"`
+
 
 D. Create Feature branch: if you got couple of peoples working together at the develop branch at once
 
