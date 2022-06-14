@@ -1,3 +1,15 @@
+- 2022-06-15  
+ 1. Clone the project code from the gitHub or Bitbucket
+ 2. Create a branch in the Bitbucket at the feature branch or working branch
+ 3. In the local repository type `git fetch --all`  
+ 4. checkout the remote branch into your local repository `git checkout feature/branchName`
+ 5. after finish stash and commit push your updated branch into remote `git push origin feature/branchName`
+ 6. Next time if you want to get the latest updated branch `git pull origin`
+ 7. use `git merge --abort` to clear the unresolved conflict during merge
+ 8. to delete a branch `git branch -D branchName`
+ 9. to show the git commit files `git show commit_id --name-only`
+
+- 2000
 1. Create a branch using `$ git branch puzzle-game`
 2. list your branch with `$ git branch`
 3. use `$ git checkout puzzle-game` to workout with your branch
