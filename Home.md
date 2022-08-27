@@ -16,3 +16,12 @@
 | [Viewing a Commit](https://github.com/potatoscript/git/wiki/View-Commit)|`show` `ls-tree`|
 | [Workflow basic](https://github.com/potatoscript/git/wiki/Workflow)|Clone Pull Push from Remote and create branch `branch` `merge`|
 | [Workflow with feature branch](https://github.com/potatoscript/git/wiki/Workflow-feature)|using `tag`|
+
+
+- If the problem is "main and master are entirely different commit histories.", the following will work
+```git
+git checkout master   
+git branch main master -f    
+git checkout main  
+git push origin main -f 
+```
