@@ -8,3 +8,5 @@ git remote add origin https://github.com/potatoscript/puzzle_game.git
 git commit -m 'commit message' //you need to make a first commit before you can push to origin(remote repository)
 git push -u origin main
 ```
+- to remove the remote
+`git remote remove origin`
