@@ -28,6 +28,7 @@ git checkout main
 git push origin main -f 
 ```
 ### Create Repository
+- Create a local repository instead of using github for the master branch
 ```git
 mkdir /c/git
 mkdir /c/git/testrepo.git
