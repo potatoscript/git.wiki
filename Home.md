@@ -19,6 +19,8 @@
 | [Workflow basic](https://github.com/potatoscript/git/wiki/Workflow)|Clone Pull Push from Remote and create branch `branch` `merge`|
 | [Workflow with feature branch](https://github.com/potatoscript/git/wiki/Workflow-feature)|using `tag`|
 
+- rename branch name
+ `$ git branch -m OLD-BRANCH-NAME NEW-BRANCH-NAME`
 
 - If the problem is "main and master are entirely different commit histories.", the following will work
 ```git
