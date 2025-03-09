@@ -18,6 +18,7 @@
 | [Viewing a Commit](https://github.com/potatoscript/git/wiki/View-Commit)|`show` `ls-tree`|
 | [Workflow basic](https://github.com/potatoscript/git/wiki/Workflow)|Clone Pull Push from Remote and create branch `branch` `merge`|
 | [Workflow with feature branch](https://github.com/potatoscript/git/wiki/Workflow-feature)|using `tag`|
+| [Wiki Repository](https://github.com/potatoscript/git/wiki/Wiki-Repository)||
 
 - rename branch name
  `$ git branch -m OLD-BRANCH-NAME NEW-BRANCH-NAME`
