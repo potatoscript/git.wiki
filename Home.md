@@ -21,6 +21,8 @@
 | [Wiki Repository](https://github.com/potatoscript/git/wiki/Wiki-Repository)||
 | [Clone Repository](https://github.com/potatoscript/git/wiki/Clone-Repository)|clone all your GitHub repositories and their corresponding wiki repositories at once|
 
+---
+
 - rename branch name
  `$ git branch -m OLD-BRANCH-NAME NEW-BRANCH-NAME`
 
@@ -40,3 +42,55 @@ cd /c/git/testrepo.git
 git init --bare
 ```
 [home](#home)
+
+---
+
+GitHub provides **unlimited public and private repositories**, but there are storage limits:  
+
+### **🔹 Repository Storage Limits**
+- **Free accounts**:  
+  - **Soft limit**: 1 GB per repository (recommended)  
+  - **Hard limit**: 100 GB per repository (enforced by GitHub)  
+  - Exceeding 1 GB may cause a warning from GitHub.  
+- **GitHub Pro / Team / Enterprise**: Higher limits, but still **100 GB per repo**.
+
+---
+
+### **🔹 File Size Limits**
+- **Individual file limit**: 100 MB (Git won't allow `push` for files larger than this).
+- **Git Large File Storage (LFS)**: Supports files **over 100 MB** but has limits:
+  - Free users get **1 GB of LFS storage** and **1 GB of LFS bandwidth** per month.
+  - Exceeding this requires a paid plan.
+
+---
+
+### **🔹 Actions & Packages**
+- **GitHub Actions storage**:
+  - Free tier: **500 MB**  
+  - Pro & Team: **2 GB**  
+  - Enterprise: **50 GB**  
+- **GitHub Packages**:
+  - Free tier: **500 MB**  
+  - Pro & Team: **2 GB**  
+
+---
+
+### **💡 How to Check Your Repository Size**
+Run this in your repo:
+```bash
+git count-objects -vH
+```
+To check on GitHub:
+1. Go to your **repo** > **Insights** > **Repository Size**.
+
+---
+
+### **🔹 How to Reduce Repo Size**
+- Use **`.gitignore`** to exclude unnecessary files.
+- Remove large files with:
+  ```bash
+  git filter-branch --force --index-filter "git rm --cached --ignore-unmatch BIG_FILE" --prune-empty --tag-name-filter cat -- --all
+  ```
+- Use **Git LFS** for large assets (`git lfs install && git lfs track "*.zip"`).
+
+---
