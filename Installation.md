@@ -1,4 +1,4 @@
-# 🛠 **GIT INSTALLATION – The Complete Beginner’s Guide** 🚀  
+# 🛠 **GIT INSTALLATION** 🚀  
 
 Welcome to **the first step** in learning Git! Before you start using Git, you need to **install it** on your computer. This guide will take you **step by step** through the installation process, whether you’re using **Windows, macOS, or Linux**.  
 
