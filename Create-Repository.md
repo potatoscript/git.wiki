@@ -1,4 +1,4 @@
-# 🛠️ **CREATE REPOSITORY – The Complete Beginner’s Guide** 🚀  
+# 🛠️ **CREATE REPOSITORY** 🚀  
 
 Now that Git is installed and set up, it's time to **create your first Git repository**! 🎉  
 
