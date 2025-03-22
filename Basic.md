@@ -1,3 +1,314 @@
+
+# 🛠️ **BASIC GIT COMMANDS** 🚀  
+
+Git commands are instructions you type into the **terminal/command prompt** to interact with Git. These commands allow you to:  
+
+✅ **Create and manage repositories** 📂  
+✅ **Add and commit changes** 📄  
+✅ **Push and pull changes from remote repositories** 🔁  
+✅ **Work with branches** 🌿  
+✅ **Undo mistakes and restore previous versions** ⏪  
+
+---
+
+# 🎯 **List of Basic Git Commands**  
+
+| **Command**      | **Description**                                                                 |
+|-----------------|---------------------------------------------------------------------------------|
+| `git init`       | Initialize a new Git repository                                                |
+| `git clone`      | Copy (clone) an existing repository                                            |
+| `git status`     | Check the status of your working directory                                     |
+| `git add`        | Add files to the staging area                                                  |
+| `git commit`     | Save changes to the local repository                                           |
+| `git log`        | View the commit history                                                        |
+| `git diff`       | View differences between changes                                               |
+| `git branch`     | Manage branches                                                                |
+| `git checkout`   | Switch between branches                                                        |
+| `git merge`      | Merge changes from one branch to another                                       |
+| `git pull`       | Fetch and merge changes from a remote repository                               |
+| `git push`       | Send changes to a remote repository                                            |
+| `git remote`     | Manage remote connections                                                       |
+| `git reset`      | Undo changes and reset commit history                                           |
+| `git stash`      | Temporarily save changes without committing                                     |
+
+---
+
+# 📌 **Step 1: Initialize a New Git Repository**  
+
+To create a new Git repository in your project folder:  
+
+```sh
+git init
+```
+✅ Output:  
+```
+Initialized empty Git repository in /path/to/your/folder/.git/
+```
+🎉 **Success!** Git is now tracking your project.  
+
+---
+
+# 📌 **Step 2: Clone an Existing Repository**  
+
+If you want to **download a repository** from GitHub, GitLab, or Bitbucket:  
+
+```sh
+git clone https://github.com/username/repository-name.git
+```
+✅ Example:  
+```sh
+git clone https://github.com/example/MyProject.git
+```
+This creates a folder called `MyProject` and downloads all the repository content into it.  
+
+---
+
+# 📌 **Step 3: Check the Status of Your Project**  
+
+To see which files have been **modified, staged, or untracked**:  
+
+```sh
+git status
+```
+✅ Output:  
+```
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+    README.md
+```
+This shows the **current status** of your files.  
+
+---
+
+# 📌 **Step 4: Add Files to Staging Area**  
+
+To add files to the **staging area** (preparing them for commit):  
+
+### 🟢 **Add a Specific File**  
+```sh
+git add filename
+```
+✅ Example:  
+```sh
+git add README.md
+```
+
+### 🟢 **Add All Files at Once**  
+```sh
+git add .
+```
+✅ This adds all modified and new files.  
+
+---
+
+# 📌 **Step 5: Commit Changes**  
+
+A **commit** saves the staged changes to the local repository. Think of it as taking a **snapshot** of your project.  
+
+```sh
+git commit -m "Your commit message"
+```
+✅ Example:  
+```sh
+git commit -m "Add initial project files"
+```
+🎉 Your changes are now **committed**!  
+
+---
+
+# 📌 **Step 6: View Commit History**  
+
+To view the commit history of your project:  
+
+```sh
+git log
+```
+✅ Output:  
+```
+commit abc1234567
+Author: John Doe <johndoe@example.com>
+Date:   Mon Jan 1 12:00:00 2025 +0000
+
+    Add initial project files
+```
+
+### 🟢 **View One-Line Summary**  
+```sh
+git log --oneline
+```
+✅ Output:  
+```
+abc1234 Initial commit
+def5678 Add README file
+```
+
+---
+
+# 📌 **Step 7: Check Differences Between Versions**  
+
+To see the changes you’ve made compared to the last commit:  
+
+```sh
+git diff
+```
+✅ If you’ve staged the changes, compare staged changes with:  
+```sh
+git diff --staged
+```
+
+---
+
+# 📌 **Step 8: Create and Manage Branches**  
+
+A **branch** is like a parallel universe where you can make changes without affecting the main project.  
+
+### 🟢 **List All Branches**  
+```sh
+git branch
+```
+✅ Output:  
+```
+* main
+  feature-branch
+```
+
+### 🟢 **Create a New Branch**  
+```sh
+git branch branch-name
+```
+✅ Example:  
+```sh
+git branch feature-branch
+```
+
+### 🟢 **Switch to a Branch**  
+```sh
+git checkout branch-name
+```
+✅ Example:  
+```sh
+git checkout feature-branch
+```
+
+### 🟢 **Create and Switch to a New Branch**  
+```sh
+git checkout -b branch-name
+```
+✅ Example:  
+```sh
+git checkout -b new-feature
+```
+
+---
+
+# 📌 **Step 9: Merge Branches**  
+
+To **merge** changes from one branch into another:  
+
+```sh
+git merge branch-name
+```
+✅ Example:  
+```sh
+git merge feature-branch
+```
+This applies the changes from `feature-branch` into the current branch.  
+
+---
+
+# 📌 **Step 10: Push Changes to Remote Repository**  
+
+To upload your changes to a **remote repository**:  
+
+```sh
+git push origin branch-name
+```
+✅ Example:  
+```sh
+git push origin main
+```
+🎉 Your changes are now on GitHub, GitLab, or Bitbucket! 🌐  
+
+---
+
+# 📌 **Step 11: Pull Changes from Remote Repository**  
+
+To **fetch** and **merge** changes from a remote repository:  
+
+```sh
+git pull origin branch-name
+```
+✅ Example:  
+```sh
+git pull origin main
+```
+This keeps your local copy **up to date**.  
+
+---
+
+# 📌 **Step 12: Reset or Undo Changes**  
+
+Sometimes, you may want to **undo** your changes.  
+
+### 🟢 **Unstage Files**  
+To remove files from the staging area:  
+```sh
+git restore --staged filename
+```
+✅ Example:  
+```sh
+git restore --staged README.md
+```
+
+### 🟢 **Undo Local Changes**  
+To discard all local changes:  
+```sh
+git restore filename
+```
+
+### 🟢 **Reset Last Commit**  
+```sh
+git reset --hard HEAD~1
+```
+This **removes** the last commit entirely. Be careful! ⚠️  
+
+---
+
+# 📌 **Step 13: Stash Your Work Temporarily**  
+
+If you need to **save your work temporarily** without committing:  
+
+```sh
+git stash
+```
+✅ When you’re ready to restore your work:  
+```sh
+git stash pop
+```
+
+---
+
+# 📌 **Step 14: Manage Remote Repositories**  
+
+To view your current remote repositories:  
+```sh
+git remote -v
+```
+
+### 🟢 **Add a Remote Repository**  
+```sh
+git remote add origin https://github.com/username/repo.git
+```
+
+### 🟢 **Change Remote URL**  
+```sh
+git remote set-url origin https://github.com/username/new-repo.git
+```
+
+
+---
+
 - use `$ ls` to list out the project folder that you want to track on<br>
 - next `cd` to the folder 
 
