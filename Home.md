@@ -2,6 +2,8 @@
 
 | **Title** | **Remark/Code** |  
 |----------------|----------------|  
+| **2025-08-17 (日)** | Generate and add an SSH key to GitHub |  
+| [SSH-Key-Setup](https://github.com/potatoscript/git/wiki/SSH-Key-Setup) | This will allow you to clone, pull, and push to GitHub using SSH without password prompts. |  
 | **Introduction to Git** | What is Git? Why use Git? Difference between Git and GitHub |  
 | [Installation](https://github.com/potatoscript/git/wiki/Installation) | Install Git on Windows, macOS, Linux |  
 | **Git Basics** | Understanding repositories, commits, branches, remotes |  
